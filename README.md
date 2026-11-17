@@ -47,7 +47,6 @@ A fresh Chrome scan of the Roboflow `gen_001499_b.png` view produced one **SI 3.
 
 - [Project plan](docs/portfolio/project-plan.pdf)
 - [Original pipeline diagram](docs/portfolio/pipeline.png)
-- [Portfolio evidence index](docs/portfolio/README.md)
 - [First demo presentation](docs/presentation/first-demo-group-2.pptx)
 - [A1 event poster](docs/design/poster-a1.pdf), plus original and design iterations
 - [Technical implementation and model history](docs/implementation-notes.md)
