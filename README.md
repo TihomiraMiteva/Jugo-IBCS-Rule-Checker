@@ -1,5 +1,7 @@
 # Jugo IBCS Rule Checker — Group 2
 
+**Latest model:** [Roboflow v4 local training and evaluation](MODEL_UPDATE.md). The earlier three-class model descriptions and scores below record the previous demo. The active model is selected by `models/active-model.json`.
+
 **Clear dashboards. Confident decisions.**
 
 A student industry project for Jugo Data Experts exploring AI-assisted review of business charts under IBCS Rule A: SIMPLIFY, avoid clutter. The product is a Chrome extension that scans the current visible page and shows potential issues, locations and official rule links in its toolbar popup.
